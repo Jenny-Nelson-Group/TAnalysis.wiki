@@ -9,7 +9,7 @@ Also, if you have the need for editing the Qt Graphical Interface, you should in
 
 ## Running the code
 
-You can run the following line command (_Windows _or _Linux_). Make sure to be at the same directory as the **TAnalysis** script:
+You can run the following line command (_Windows_ or _Linux_). Make sure to be at the same directory as the **TAnalysis** script:
 `python TAnalysis.py`
 
 In addition, you can run it from your IDE. Or you might create a link to execute the script. What ever floats your boat.
